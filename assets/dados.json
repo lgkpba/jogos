@@ -72,12 +72,12 @@
       "Clever Endeavour Games"
     ],
     "gratuito": false,
-    "emPromocao": true,
-    "desconto": 55,
+    "emPromocao": false,
+    "desconto": 0,
     "precoOriginal": 44.99,
-    "precoAtual": 20.24,
+    "precoAtual": 44.99,
     "moeda": "BRL",
-    "precoFormatado": "R$ 20,24",
+    "precoFormatado": "R$ 44,99",
     "url": "https://store.steampowered.com/app/386940/"
   },
   "Dark Souls Remastered": {
@@ -156,12 +156,12 @@
       "TARK"
     ],
     "gratuito": false,
-    "emPromocao": true,
-    "desconto": 40,
+    "emPromocao": false,
+    "desconto": 0,
     "precoOriginal": 19.99,
-    "precoAtual": 11.99,
+    "precoAtual": 19.99,
     "moeda": "BRL",
-    "precoFormatado": "R$ 11,99",
+    "precoFormatado": "R$ 19,99",
     "url": "https://store.steampowered.com/app/4656000/"
   },
   "R.E.P.O": {
