@@ -23,7 +23,7 @@
     "id": 602960,
     "nome": "Barotrauma",
     "descricao": "Barotrauma é um simulador cooperativo em 2D de terror, sobrevivência e RPG, no espaço. Controle seu submarino, conclua missões. encare monstros, conserte vazamentos, opere o maquinário, cuide da tripulação e fabrique itens. Cuidado: o perigo é imprevisível em Barotrauma!",
-    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/header.jpg?t=1795025064",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/0ca63d888fb17c76fdff740d4baa64744d51463b/header_alt_assets_23.jpg?t=1796221614",
     "desenvolvedores": [
       "FakeFish",
       "Undertow Games"
@@ -32,12 +32,12 @@
       "Daedalic Entertainment"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 50,
     "precoOriginal": 114.99,
-    "precoAtual": 114.99,
+    "precoAtual": 57.49,
     "moeda": "BRL",
-    "precoFormatado": "R$ 114,99",
+    "precoFormatado": "R$ 57,49",
     "url": "https://store.steampowered.com/app/602960/"
   },
   "Crack": {
