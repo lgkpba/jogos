@@ -3,7 +3,7 @@
     "id": 3844970,
     "nome": "Burgling Gnomes",
     "descricao": "Um jogo cooperativo online com roubo de casas e muito caos na pele de um pequeno gnomo. Fuja de perigos, modifique itens domésticos roubados e cumpra tarefas para o Gnomo Supremo. Fabrique equipamentos e aprimore sua casa para facilitar as missões e obter mais sucesso.",
-    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/d6127e4eabda23e1d1c727a1875e6b6cb0e634ae/header.jpg?t=1787427131",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/d6127e4eabda23e1d1c727a1875e6b6cb0e634ae/header.jpg?t=1796336935",
     "desenvolvedores": [
       "Fobri"
     ],
@@ -11,12 +11,12 @@
       "Fobri"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 40,
     "precoOriginal": 32.99,
-    "precoAtual": 32.99,
+    "precoAtual": 19.79,
     "moeda": "BRL",
-    "precoFormatado": "R$ 32,99",
+    "precoFormatado": "R$ 19,79",
     "url": "https://store.steampowered.com/app/3844970/"
   },
   "Barotrauma": {
