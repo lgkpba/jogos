@@ -168,7 +168,7 @@
     "id": 3241660,
     "nome": "R.E.P.O",
     "descricao": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
-    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1793278962",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
     "desenvolvedores": [
       "semiwork"
     ],
@@ -176,12 +176,12 @@
       "semiwork"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 35,
     "precoOriginal": 29.99,
-    "precoAtual": 29.99,
+    "precoAtual": 19.49,
     "moeda": "BRL",
-    "precoFormatado": "R$ 29,99",
+    "precoFormatado": "R$ 19,49",
     "url": "https://store.steampowered.com/app/3241660/"
   },
   "Night Club Simulator": {
