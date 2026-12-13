@@ -223,5 +223,168 @@
     "moeda": null,
     "precoFormatado": null,
     "url": "https://store.steampowered.com/app/5509830/"
+  },
+  "Soulframe": {
+    "id": 4095380,
+    "nome": "Soulframe",
+    "descricao": "Dos criadores do Warframe emerge um novo RPG de ação e fantasia. Forje sua lenda com espada, arco e magia enquanto lidera a luta contra uma infâmia que devora o mundo.",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4095380/3fb8986f870e6c87bb0da141b590b667056c5e59/header.jpg?t=1796962189",
+    "desenvolvedores": [
+      "Digital Extremes"
+    ],
+    "publicadoras": [
+      "Digital Extremes"
+    ],
+    "gratuito": true,
+    "emPromocao": false,
+    "desconto": 0,
+    "precoOriginal": null,
+    "precoAtual": null,
+    "moeda": null,
+    "precoFormatado": null,
+    "url": "https://store.steampowered.com/app/4095380/"
+  },
+  "Valheim": {
+    "id": 892970,
+    "nome": "Valheim",
+    "descricao": "Um jogo colaborativo de exploração e sobrevivência para 1 a 10 jogadores em um mundo de geração procedural inspirado pela cultura Viking. Batalhe, construa e conquiste para viver uma saga digna da proteção de Odin!",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/df65cafab20dae97a243c7cc988e8bf959e4b906/header.jpg?t=1791544831",
+    "desenvolvedores": [
+      "Iron Gate AB"
+    ],
+    "publicadoras": [
+      "Coffee Stain Publishing"
+    ],
+    "gratuito": false,
+    "emPromocao": false,
+    "desconto": 0,
+    "precoOriginal": 89.99,
+    "precoAtual": 89.99,
+    "moeda": "BRL",
+    "precoFormatado": "R$ 89,99",
+    "url": "https://store.steampowered.com/app/892970/"
+  },
+  "Grounded": {
+    "id": 962130,
+    "nome": "Grounded",
+    "descricao": "The world is a vast, beautiful and dangerous place – especially when you have been shrunk to the size of an ant. Can you thrive alongside the hordes of giant insects, fighting to survive the perils of the backyard?",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/962130/header.jpg?t=1768264530",
+    "desenvolvedores": [
+      "Obsidian Entertainment"
+    ],
+    "publicadoras": [
+      "Xbox Game Studios"
+    ],
+    "gratuito": false,
+    "emPromocao": false,
+    "desconto": 0,
+    "precoOriginal": 199,
+    "precoAtual": 199,
+    "moeda": "BRL",
+    "precoFormatado": "R$ 199,00",
+    "url": "https://store.steampowered.com/app/962130/"
+  },
+  "Grounded 2": {
+    "id": 2661300,
+    "nome": "Grounded 2",
+    "descricao": "Shrunk again, but the world is much larger. In this open-world, single-player or co-op survival adventure, craft weapons and armor, build your base, and traverse the playground on your buggy. But something else is out there—and it hasn’t forgotten you.",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2661300/91c758b9591805d15b26d9fa185a8b9ebab0a334/header.jpg?t=1792539149",
+    "desenvolvedores": [
+      "Obsidian Entertainment",
+      "Eidos-Montréal"
+    ],
+    "publicadoras": [
+      "Xbox Game Studios"
+    ],
+    "gratuito": false,
+    "emPromocao": false,
+    "desconto": 0,
+    "precoOriginal": 149,
+    "precoAtual": 149,
+    "moeda": "BRL",
+    "precoFormatado": "R$ 149,00",
+    "url": "https://store.steampowered.com/app/2661300/"
+  },
+  "Runescape: Dragon Wilds": {
+    "id": 1374490,
+    "nome": "Runescape: Dragon Wilds",
+    "descricao": "Os dragões despertaram no continente esquecido de Ashenfall em RuneScape. Colete, construa, melhore habilidades e crie itens nesta aventura cooperativa de sobrevivência. A única chance de enfrentar a Dragoa Rainha é dominando técnicas de sobrevivência e revelando segredos antigos.",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/247639e2b2512f68a0f9b456145b1dd89020f5f4/header_alt_assets_5.jpg?t=1796724404",
+    "desenvolvedores": [
+      "Jagex Ltd"
+    ],
+    "publicadoras": [
+      "Jagex Ltd",
+      "H2 Interactive Co., Ltd.",
+      "Graph"
+    ],
+    "gratuito": false,
+    "emPromocao": true,
+    "desconto": 30,
+    "precoOriginal": 114.99,
+    "precoAtual": 80.49,
+    "moeda": "BRL",
+    "precoFormatado": "R$ 80,49",
+    "url": "https://store.steampowered.com/app/1374490/"
+  },
+  "Palworld": {
+    "id": 1623730,
+    "nome": "Palworld",
+    "descricao": "Este é um jogo completamente inovador de fabricação e sobrevivência em mundo aberto com suporte para vários jogadores. Nele você reúne criaturas fantásticas conhecidas como &quot;Pals&quot; em um vasto mundo e as usa em batalhas ou para trabalhos em construção, fazendas ou fábricas.",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+    "desenvolvedores": [
+      "Pocketpair"
+    ],
+    "publicadoras": [
+      "Pocketpair"
+    ],
+    "gratuito": false,
+    "emPromocao": true,
+    "desconto": 30,
+    "precoOriginal": 88.99,
+    "precoAtual": 62.29,
+    "moeda": "BRL",
+    "precoFormatado": "R$ 62,29",
+    "url": "https://store.steampowered.com/app/1623730/"
+  },
+  "Rust": {
+    "id": 252490,
+    "nome": "Rust",
+    "descricao": "O único objetivo no Rust é sobreviver. Tudo contribui para sua morte: os animais selvagens da ilha, outros habitantes, o ambiente e outros sobreviventes. Faça o que for preciso para durar mais uma noite.",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+    "desenvolvedores": [
+      "Facepunch Studios"
+    ],
+    "publicadoras": [
+      "Facepunch Studios"
+    ],
+    "gratuito": false,
+    "emPromocao": true,
+    "desconto": 50,
+    "precoOriginal": 119.99,
+    "precoAtual": 59.99,
+    "moeda": "BRL",
+    "precoFormatado": "R$ 59,99",
+    "url": "https://store.steampowered.com/app/252490/"
+  },
+  "No Man's Sky": {
+    "id": 275850,
+    "nome": "No Man's Sky",
+    "descricao": "No Man's Sky é um jogo de ficção científica de exploração e sobrevivência num universo com geração processual infinita.",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043",
+    "desenvolvedores": [
+      "Hello Games"
+    ],
+    "publicadoras": [
+      "Hello Games"
+    ],
+    "gratuito": false,
+    "emPromocao": true,
+    "desconto": 60,
+    "precoOriginal": 162,
+    "precoAtual": 64.8,
+    "moeda": "BRL",
+    "precoFormatado": "R$ 64,80",
+    "url": "https://store.steampowered.com/app/275850/"
   }
 }
