@@ -32,12 +32,12 @@
       "Daedalic Entertainment"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 50,
     "precoOriginal": 114.99,
-    "precoAtual": 114.99,
+    "precoAtual": 57.49,
     "moeda": "BRL",
-    "precoFormatado": "R$ 114,99",
+    "precoFormatado": "R$ 57,49",
     "url": "https://store.steampowered.com/app/602960/"
   },
   "Crack": {
@@ -52,12 +52,12 @@
       "Rafoli"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 20,
     "precoOriginal": 24.99,
-    "precoAtual": 24.99,
+    "precoAtual": 19.99,
     "moeda": "BRL",
-    "precoFormatado": "R$ 24,99",
+    "precoFormatado": "R$ 19,99",
     "url": "https://store.steampowered.com/app/4312190/"
   },
   "Ultimate Chicken Horse": {
@@ -72,12 +72,12 @@
       "Clever Endeavour Games"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 65,
     "precoOriginal": 44.99,
-    "precoAtual": 44.99,
+    "precoAtual": 15.74,
     "moeda": "BRL",
-    "precoFormatado": "R$ 44,99",
+    "precoFormatado": "R$ 15,74",
     "url": "https://store.steampowered.com/app/386940/"
   },
   "Dark Souls Remastered": {
@@ -148,7 +148,7 @@
     "id": 4656000,
     "nome": "Bombanana",
     "descricao": "Desarme de bomba caótico e divertido, com amigos macacos! Em trio, cooperem assumindo o papel do macaco cego, surdo ou mudo. Cada jogador tem parte das informações; juntos, vocês devem descobrir o que fazer. Comuniquem-se, resolvam desafios e corram contra o tempo. Desarme a tempo ou voe pelos ares!",
-    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/99c086faba625a8d3bc459bab444087d257ccbe1/header.jpg?t=1796590648",
+    "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/46431254aec3bb459f3b427b691e5609a69f2328/header_alt_assets_1.jpg?t=1797532774",
     "desenvolvedores": [
       "Lefto Studio"
     ],
@@ -156,12 +156,12 @@
       "TARK"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 40,
     "precoOriginal": 19.99,
-    "precoAtual": 19.99,
+    "precoAtual": 11.99,
     "moeda": "BRL",
-    "precoFormatado": "R$ 19,99",
+    "precoFormatado": "R$ 11,99",
     "url": "https://store.steampowered.com/app/4656000/"
   },
   "R.E.P.O": {
@@ -196,12 +196,12 @@
       "Clock Wizard Games"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 80,
     "precoOriginal": 46.99,
-    "precoAtual": 46.99,
+    "precoAtual": 9.39,
     "moeda": "BRL",
-    "precoFormatado": "R$ 46,99",
+    "precoFormatado": "R$ 9,39",
     "url": "https://store.steampowered.com/app/2943670/"
   },
   "We Clean Rivers": {
@@ -256,12 +256,12 @@
       "Coffee Stain Publishing"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 20,
     "precoOriginal": 89.99,
-    "precoAtual": 89.99,
+    "precoAtual": 71.99,
     "moeda": "BRL",
-    "precoFormatado": "R$ 89,99",
+    "precoFormatado": "R$ 71,99",
     "url": "https://store.steampowered.com/app/892970/"
   },
   "Grounded": {
@@ -276,12 +276,12 @@
       "Xbox Game Studios"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 60,
     "precoOriginal": 199,
-    "precoAtual": 199,
+    "precoAtual": 79.6,
     "moeda": "BRL",
-    "precoFormatado": "R$ 199,00",
+    "precoFormatado": "R$ 79,60",
     "url": "https://store.steampowered.com/app/962130/"
   },
   "Grounded 2": {
@@ -297,12 +297,12 @@
       "Xbox Game Studios"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 20,
     "precoOriginal": 149,
-    "precoAtual": 149,
+    "precoAtual": 119.2,
     "moeda": "BRL",
-    "precoFormatado": "R$ 149,00",
+    "precoFormatado": "R$ 119,20",
     "url": "https://store.steampowered.com/app/2661300/"
   },
   "Runescape: Dragon Wilds": {
@@ -379,12 +379,12 @@
       "Hello Games"
     ],
     "gratuito": false,
-    "emPromocao": false,
-    "desconto": 0,
+    "emPromocao": true,
+    "desconto": 60,
     "precoOriginal": 162,
-    "precoAtual": 162,
+    "precoAtual": 64.8,
     "moeda": "BRL",
-    "precoFormatado": "R$ 162,00",
+    "precoFormatado": "R$ 64,80",
     "url": "https://store.steampowered.com/app/275850/"
   }
 }
